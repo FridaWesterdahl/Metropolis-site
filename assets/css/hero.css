@@ -39,7 +39,7 @@
 .section-label,
 .promise-kicker,
 .detail-label {
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: .19em;
 }
@@ -89,7 +89,7 @@ h3 {
   max-width: 470px;
   margin-bottom: 31px;
   color: #b7c7da;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -109,7 +109,7 @@ h3 {
   overflow: hidden;
   padding: 0 19px;
   border-radius: 3px;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
   isolation: isolate;
   transition: background .2s ease;
@@ -148,7 +148,7 @@ h3 {
 .text-link,
 .inline-link {
   color: #d9e4f2;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 600;
   transition: color .2s ease;
 }
@@ -165,7 +165,7 @@ h3 {
   gap: 9px;
   margin-top: 48px;
   color: #93a9c5;
-  font-size: 10px;
+  font-size: 13px;
   letter-spacing: .07em;
 }
 
@@ -295,7 +295,7 @@ h3 {
   align-items: center;
   gap: 9px;
   color: #aac9ed;
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: .12em;
   line-height: 1.55;
@@ -316,7 +316,7 @@ h3 {
   border: 1px solid rgb(142 178 219 / 26%);
   background: rgb(8 28 54 / 92%);
   color: #b8cce5;
-  font-size: 8px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: .12em;
 }
@@ -329,7 +329,7 @@ h3 {
   border-radius: 2px;
   background: rgb(0 126 213 / 20%);
   color: #78b9ff;
-  font: 700 8px var(--font-display);
+  font: 700 11px var(--font-display);
 }
 
 .node-top { top: 11%; left: 50%; transform: translateX(-50%); }
@@ -345,7 +345,7 @@ h3 {
   align-items: center;
   gap: 7px;
   color: #9ab0cb;
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: .14em;
 }
@@ -367,7 +367,7 @@ h3 {
   right: 7%;
   bottom: 5%;
   color: #7892b1;
-  font-size: 7px;
+  font-size: 10px;
   letter-spacing: .09em;
   line-height: 1.8;
   text-align: right;
@@ -381,14 +381,14 @@ h3 {
   justify-content: space-between;
   border-top: 1px solid rgb(255 255 255 / 13%);
   color: #718aa7;
-  font-size: 8px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: .15em;
 }
 
 .hero-bottom a {
   color: #9bb1cc;
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 500;
   letter-spacing: .02em;
 }

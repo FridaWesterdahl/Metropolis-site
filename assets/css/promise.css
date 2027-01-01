@@ -23,7 +23,7 @@
 .promise-kicker {
   margin: 0 0 18px;
   color: #55afe9;
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .promise-content h2 {
@@ -38,7 +38,7 @@
   max-width: 520px;
   margin-bottom: 25px;
   color: #a4b7ce;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -71,7 +71,7 @@
 .promise-aside p {
   margin: 0;
   color: #8299b6;
-  font-size: 8px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: .16em;
   line-height: 1.7;
