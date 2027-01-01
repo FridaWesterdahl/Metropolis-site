@@ -1,0 +1,95 @@
+.contact {
+  position: relative;
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 87% 20%, rgb(0 126 213 / 7%), transparent 36%),
+    var(--paper);
+}
+
+.contact h2 span {
+  color: var(--blue);
+}
+
+.contact::after {
+  position: absolute;
+  top: 0;
+  right: 9%;
+  width: 1px;
+  height: 100%;
+  background: rgb(2 41 80 / 8%);
+  content: "";
+}
+
+.contact-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr .8fr;
+  gap: 100px;
+}
+
+.contact h2 {
+  margin-top: 25px;
+  margin-bottom: 16px;
+  font-size: clamp(46px, 5vw, 62px);
+}
+
+.contact-copy > p {
+  max-width: 390px;
+  margin-bottom: 26px;
+  color: #607087;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.contact-details {
+  display: grid;
+  align-content: center;
+  gap: 0;
+  padding-top: 13px;
+}
+
+.contact-detail {
+  display: grid;
+  gap: 12px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-detail:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.detail-label {
+  color: #74849a;
+  font-size: 8px;
+}
+
+.contact-detail a,
+.contact-detail address {
+  color: #31455f;
+  font-size: 14px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.contact-detail a span {
+  display: inline-block;
+  margin-left: 6px;
+  color: #48a8e7;
+  font-size: 12px;
+  transition: transform .2s ease;
+}
+
+.contact-detail a {
+  transition: color .2s ease;
+}
+
+.contact-detail a:hover {
+  color: var(--blue);
+}
+
+.contact-detail a:hover span {
+  transform: translate(3px, -3px);
+}

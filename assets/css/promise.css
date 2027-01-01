@@ -1,0 +1,79 @@
+.promise {
+  color: var(--white);
+  background:
+    radial-gradient(ellipse at 87% 20%, rgb(0 126 213 / 18%), transparent 36%),
+    linear-gradient(135deg, #022950, #011b33);
+}
+
+.promise .section-label {
+  color: #8299b6;
+}
+
+.promise-layout {
+  display: grid;
+  grid-template-columns: 24% 1fr 160px;
+  gap: 38px;
+  align-items: start;
+}
+
+.promise-content {
+  max-width: 570px;
+}
+
+.promise-kicker {
+  margin: 0 0 18px;
+  color: #55afe9;
+  font-size: 9px;
+}
+
+.promise-content h2 {
+  margin-bottom: 18px;
+}
+
+.promise-content h2 span {
+  color: #8bc5ef;
+}
+
+.promise-copy {
+  max-width: 520px;
+  margin-bottom: 25px;
+  color: #a4b7ce;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.button-dark {
+  color: var(--white);
+  background: var(--navy);
+}
+
+.button-dark:hover {
+  background: #08406b;
+}
+
+.button-dark span {
+  color: #55afe9;
+}
+
+.promise-aside {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding-top: 85px;
+}
+
+.promise-mark-image {
+  display: block;
+  width: 90px;
+  height: auto;
+}
+
+.promise-aside p {
+  margin: 0;
+  color: #8299b6;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.7;
+  text-align: center;
+}

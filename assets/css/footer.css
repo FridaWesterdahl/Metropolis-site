@@ -1,0 +1,43 @@
+.site-footer {
+  color: #a1b1c6;
+  background: #011b33;
+}
+
+.footer-inner {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-brand {
+  color: var(--white);
+}
+
+.footer-brand .brand-mark-image {
+  width: 42px;
+}
+
+.footer-brand .brand-wordmark {
+  width: 122px;
+}
+
+.footer-note,
+.copyright,
+.back-top {
+  font-size: 9px;
+}
+
+.copyright {
+  color: #71839a;
+}
+
+.back-top {
+  color: #b8c7d9;
+}
+
+.back-top span {
+  margin-left: 6px;
+  color: #69b4ff;
+}
